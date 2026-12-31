@@ -1,9 +1,14 @@
 {
-  "desc": "bilibili-H —— 对接哔哩哔哩的 MusicFree 音源插件",
+  "desc": "bilibili-H / Qi Shui-H —— MusicFree 音源插件集合",
   "plugins": [
     {
       "name": "bilibili-H",
       "url": "https://raw.githubusercontent.com/992h/musicfree-plugins/main/bilibili-H.js",
+      "version": "1.0.0"
+    },
+    {
+      "name": "Qi Shui-H",
+      "url": "https://raw.githubusercontent.com/992h/musicfree-plugins/main/QiShui-H.js",
       "version": "1.0.0"
     }
   ]
