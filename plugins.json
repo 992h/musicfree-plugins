@@ -1,0 +1,10 @@
+{
+  "desc": "bilibili-H —— 对接哔哩哔哩的 MusicFree 音源插件",
+  "plugins": [
+    {
+      "name": "bilibili-H",
+      "url": "https://raw.githubusercontent.com/992h/musicfree-plugins/main/bilibili-H.js",
+      "version": "1.0.0"
+    }
+  ]
+}
